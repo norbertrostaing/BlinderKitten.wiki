@@ -1,0 +1,1 @@
+Infos about fixture types and channel configs
